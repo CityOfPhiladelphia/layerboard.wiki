@@ -1,4 +1,4 @@
-# esri-leaflet-webmap
+# esri-leaflet-webmap and L.esri.WebMap
 
 The esri-leaflet-webmap folder contains an adaptation of the project [L.esri.WebMap](https://github.com/ynunokawa/L.esri.WebMap), which we [forked](https://github.com/CityOfPhiladelphia/L.esri.WebMap).
 
