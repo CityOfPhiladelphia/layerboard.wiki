@@ -13,3 +13,4 @@ The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) fr
 ## Wiki Topics
 * [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
 * [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/openmaps/wiki/util-esri-leaflet-legend-compat-src-edit.js)
+* [leaflet-measure](https://github.com/CityOfPhiladelphia/openmaps/wiki/leaflet-measure)
