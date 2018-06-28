@@ -7,8 +7,9 @@ OpenMaps is a website for investigating data hosted by the City of Philadelphia.
 
 ## The OpenMaps Src Code
 
-The src code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework, and is bundled using [Webpack](https://webpack.js.org/).  A number of other github projects were used in development.
+The src code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework, and is bundled using [Webpack](https://webpack.js.org/).  A number of other github projects were used in development - some of these were borderline abandoned projects, which we had to hack on in order to be able to use.
 
 
 ## Wiki Topics
-[esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
+* [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
+* [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/openmaps/wiki/util-esri-leaflet-legend-compat-src-edit.js)
