@@ -1,0 +1,1 @@
+# util/esri-leaflet-legend-compat-src-edit.js
