@@ -6,13 +6,25 @@ layerboard is a framework for creating apps for investigating data hosted by the
 
 ## The layerboard Source Code
 
-The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework, and is bundled using [Webpack](https://webpack.js.org/).  A number of other github projects were used in development - some of these were borderline abandoned projects, which we had to hack on in order to be able to use.
+The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework, and is bundled using [Rollup](https://rollupjs.org/guide/en).  A number of other github projects were used in development - some of these were borderline abandoned projects, which we had to hack on in order to be able to use.
 
+## Custom changes
 
-## Wiki Topics
 * [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
 * [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-legend-compat-src-edit.js)
 * [leaflet-measure](https://github.com/CityOfPhiladelphia/openmaps/wiki/leaflet-measure)
+
+## Guide
+
+The following pages include details and links to further details in other libraries about how to include components in your Mapboard instance:
+
+### [Base Configuration](https://github.com/CityOfPhiladelphia/layerboard/wiki/Base-Configuration)
+
+### [main.js](https://github.com/CityOfPhiladelphia/layerboard/wiki/main.js)
+
+### [Topic Panel](https://github.com/CityOfPhiladelphia/layerboard/wiki/Layerboard-Topic-Panel)
+
+### [Map Panel](https://github.com/CityOfPhiladelphia/layerboard/wiki/Layerboard-Map-Panel)
 
 ## Behind the Scenes
 
