@@ -4,4 +4,5 @@ The topic panel shows a set of checkboxes, each of which turn on and off layers 
 
 #### Components -- from the repo [phila-vue-comps](https://github.com/CityOfPhiladelphia/phila-vue-comps)
 
-* [Checkbox] (https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Checkbox)
+* [Checkbox](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Checkbox)
+* [LegendBox](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/LegendBox)
