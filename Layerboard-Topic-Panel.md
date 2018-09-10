@@ -6,3 +6,4 @@ The topic panel shows a set of checkboxes, each of which turn on and off layers 
 
 * [Checkbox](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Checkbox)
 * [LegendBox](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/LegendBox)
+* [Slider](https://github.com/CityOfPhiladelphia/phila-vue-comps/wiki/Slider)
