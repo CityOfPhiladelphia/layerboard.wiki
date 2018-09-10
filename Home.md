@@ -28,9 +28,9 @@ The following pages include details and links to further details in other librar
 
 ## Custom changes
 
-* [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
-* [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/openmaps/wiki/esri-leaflet-legend-compat-src-edit.js)
-* [leaflet-measure](https://github.com/CityOfPhiladelphia/openmaps/wiki/leaflet-measure)
+* [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/layerboard/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
+* [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/layerboard/wiki/esri-leaflet-legend-compat-src-edit.js)
+* [leaflet-measure](https://github.com/CityOfPhiladelphia/layerboard/wiki/leaflet-measure)
 
 ## Behind the Scenes
 
