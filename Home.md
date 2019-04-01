@@ -6,13 +6,13 @@ layerboard is a framework for creating apps for investigating data hosted by the
 
 ## The layerboard Source Code
 
-The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework, and is bundled using [Rollup](https://rollupjs.org/guide/en).  A number of other github projects were used in development - some of these were borderline abandoned projects, which we had to hack on in order to be able to use.
+The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework.  A number of other github projects were used in development.
 
 ## Tutorial
 
 The following tutorial will walk you through the basic steps of adding a layerboard component to an existing application:
 
-### [Getting started](https://github.com/CityOfPhiladelphia/layerboard/wiki/Getting-started)
+### [Mapboard wiki - Vue Project Tutorial](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 
 ## Guide
 
