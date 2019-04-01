@@ -16,7 +16,7 @@ The following tutorial will walk you through the basic steps of adding a layerbo
 
 ## Guide
 
-The following pages include details and links to further details in other libraries about how to include components in your Mapboard instance:
+The following pages include details and links to further details in other libraries about how to include components in your layerboard instance:
 
 ### [Base Configuration](https://github.com/CityOfPhiladelphia/layerboard/wiki/Base-Configuration)
 
