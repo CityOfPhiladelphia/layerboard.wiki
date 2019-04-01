@@ -2,15 +2,19 @@
 
 ## What is layerboard ([@philly/layerboard](https://www.npmjs.com/package/@philly/layerboard) in [npmjs.com](https://npmjs.com))?
 
-layerboard is a framework for creating apps for investigating data hosted by the City of Philadelphia. It shows a map panel on the right, and a list of layers on the left, which can be turned on and off on the map with checkboxes.
+layerboard is a framework for creating apps for investigating data hosted in ArcGIS Online WebMaps. It shows a map panel on the right, and a list of layers on the left, which can be turned on and off on the map with checkboxes.
 
 ## The layerboard Source Code
 
-The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework.  A number of other github projects were used in development.
+The source code is all ES6 JavaScript, and uses the [Vue](https://vuejs.org/) framework.
+
+This project is very similar to the project [Mapboard](https://github.com/CityOfPhiladelphia/mapboard/wiki).  Many gaps in this wiki may be filled by information from the [Mapboard wiki](https://github.com/CityOfPhiladelphia/mapboard/wiki), especially the section on setting up a Vue Project.
+
+A number of other github projects were forked and used in development - see more infomation about them [here](https://github.com/CityOfPhiladelphia/phila-vue-mapping/wiki/ForkedDependencies).
 
 ## Tutorial
 
-The following tutorial will walk you through the basic steps of adding a layerboard component to an existing application:
+The following tutorial from the Mapboard wiki will walk you through the basic steps of adding a layerboard component to an existing application:
 
 ### [Mapboard wiki - Vue Project Tutorial](https://github.com/CityOfPhiladelphia/mapboard/wiki/Vue-Project-Intro)
 
@@ -25,12 +29,6 @@ The following pages include details and links to further details in other librar
 ### [Topic Panel](https://github.com/CityOfPhiladelphia/layerboard/wiki/Layerboard-Topic-Panel)
 
 ### [Map Panel](https://github.com/CityOfPhiladelphia/layerboard/wiki/Layerboard-Map-Panel)
-
-## Custom changes
-
-* [esri-leaflet-webmap and L.esri.WebMap](https://github.com/CityOfPhiladelphia/layerboard/wiki/esri-leaflet-webmap-and-L.esri.WebMap)
-* [esri-leaflet-legend](https://github.com/CityOfPhiladelphia/layerboard/wiki/esri-leaflet-legend-compat-src-edit.js)
-* [leaflet-measure](https://github.com/CityOfPhiladelphia/layerboard/wiki/leaflet-measure)
 
 ## Behind the Scenes
 
