@@ -55,10 +55,10 @@ Many of these links are to the mapboard wiki, since much of the information on a
 * [dataSources](https://github.com/CityOfPhiladelphia/mapboard/wiki/dataSources)
 * [topics](https://github.com/CityOfPhiladelphia/mapboard/wiki/topics)
   * [topic components](https://github.com/CityOfPhiladelphia/mapboard/wiki/topic_components)
+* [map](https://github.com/CityOfPhiladelphia/mapboard/wiki/map)
 
 
 ### Non-required options
-* [map](https://github.com/CityOfPhiladelphia/mapboard/wiki/map)
 * [legendControls](https://github.com/CityOfPhiladelphia/mapboard/wiki/legendControls)
 * [rootStyle](https://github.com/CityOfPhiladelphia/mapboard/wiki/rootStyle)
 * [router](https://github.com/CityOfPhiladelphia/mapboard/wiki/router)
