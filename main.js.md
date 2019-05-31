@@ -73,6 +73,7 @@ Many of these links are to the mapboard wiki, since much of the information on a
 * [defaultAddress](https://github.com/CityOfPhiladelphia/mapboard/wiki/defaultAddress)
 * [addressHeaderAdditionalInfo](https://github.com/CityOfPhiladelphia/mapboard/wiki/addressHeaderAdditionalInfo)
 * [footerContent](https://github.com/CityOfPhiladelphia/mapboard/wiki/footerContent)
+* [customComps](https://github.com/CityOfPhiladelphia/mapboard/wiki/customComps)
 
 
 
