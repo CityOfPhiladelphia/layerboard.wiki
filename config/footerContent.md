@@ -27,7 +27,7 @@
             text: 'Feedback',
             target: 'blank',
             customStyle: { 'color': 'white', 'border-bottom': '0px' },
-            href: '//philagsg.typeform.com/to/GQOPjW'
+            href: '//exampleurl.com'
           }
         }
       ]
