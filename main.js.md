@@ -72,6 +72,7 @@ Many of these links are to the mapboard wiki, since much of the information on a
 * [transforms](https://github.com/CityOfPhiladelphia/mapboard/wiki/transforms)
 * [defaultAddress](https://github.com/CityOfPhiladelphia/mapboard/wiki/defaultAddress)
 * [addressHeaderAdditionalInfo](https://github.com/CityOfPhiladelphia/mapboard/wiki/addressHeaderAdditionalInfo)
+* [footerContent](https://github.com/CityOfPhiladelphia/layerboard/wiki/footerContent)
 
 
 
