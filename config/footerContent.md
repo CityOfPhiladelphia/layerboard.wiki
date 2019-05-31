@@ -3,35 +3,32 @@
 
 ## footerContent configuration
 
-
-Example:
-
-        footerContent: {
+    footerContent: {
+      components: [
+        {
+          type: 'PopoverLink',
+          options: {
+            height: '92%',
+            customStyle: { 'color': 'white', 'border-bottom': '0px' },
             components: [
-                {
-                type: 'PopoverLink',
-                options: {
-                    height: '92%',
-                    customStyle: { 'color': 'white', 'border-bottom': '0px' },
-                    components: [
-                        {
-                            type: 'about'
-                        }
-                    ]
-                },
-                slots: {
-                    shouldShowValue: false,
-                    value: 'Help'
-                }
-                },
-                {
-                    type: 'Anchor',
-                    options: {
-                        text: 'Feedback',
-                        target: 'blank',
-                        customStyle: { 'color': 'white', 'border-bottom': '0px' },
-                        href: '//exampleurl.com'
-                    }
-                }
+              {
+                type: 'about'
+              }
             ]
-            },
+          },
+          slots: {
+            shouldShowValue: false,
+            value: 'Help'
+          }
+        },
+        {
+          type: 'Anchor',
+          options: {
+            text: 'Feedback',
+            target: 'blank',
+            customStyle: { 'color': 'white', 'border-bottom': '0px' },
+            href: '//philagsg.typeform.com/to/GQOPjW'
+          }
+        }
+      ]
+    },
