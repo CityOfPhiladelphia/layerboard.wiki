@@ -81,7 +81,7 @@ Many of these links are to the mapboard wiki, since much of the information on a
 
 example:
 
-    import layerboard from '@philly/layerboard/src/main.js';
+    import layerboard from '@phila/layerboard/src/main.js';
     var BASE_CONFIG_URL = 'https://cdn.jsdelivr.net/gh/cityofphiladelphia/layerboard-default-base-config@8e227b2abe04a0dee3a327ccab9d7dc49e1b6354/config.js';
     var WEBMAP_ID = '1596df70df0349e293ceec46a06ccc50';
 
